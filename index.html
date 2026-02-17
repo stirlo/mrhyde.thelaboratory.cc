@@ -1,0 +1,186 @@
+---
+layout: default
+title: MrHydeBlog
+---
+
+<div class="app-page">
+  <div class="hero">
+    <div class="app-hero-icon" style="background: linear-gradient(135deg, #10b981, #059669);"></div>
+    <div class="hero-content">
+      <h1 class="app-title">MrHydeBlog</h1>
+      <p class="app-description">Streamline Jekyll setup and blog editing on iOS</p>
+      <div class="platform-badges">
+        <span class="badge">iOS</span>
+        <span class="badge">iPad</span>
+      </div>
+    </div>
+  </div>
+
+  <section class="features">
+    <h2 class="section-title">Features</h2>
+    <div class="feature-grid">
+      <div class="feature-card">
+        <div class="feature-icon">📝</div>
+        <h3>Jekyll Setup</h3>
+        <p>Create new Jekyll sites from professional templates</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">✏️</div>
+        <h3>Blog Editor</h3>
+        <p>Edit existing Jekyll blog posts with Markdown support</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">👁️</div>
+        <h3>Live Preview</h3>
+        <p>Preview your posts in real-time before publishing</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">🔄</div>
+        <h3>GitHub Sync</h3>
+        <p>Seamlessly sync your posts with GitHub repositories</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="privacy">
+    <h2 class="section-title">Privacy Policy</h2>
+    <div class="privacy-content">
+      <p><strong>MrHydeBlog</strong> is committed to protecting your privacy. This app processes all data locally on your device.</p>
+
+      <h3>Data Collection</h3>
+      <ul>
+        <li>We do not collect any personal data</li>
+        <li>No data is transmitted to external servers</li>
+        <li>All computations happen on your device</li>
+      </ul>
+
+      <h3>Third-Party Services</h3>
+      <ul>
+        <li>No third-party analytics</li>
+        <li>No advertising or tracking</li>
+        <li>No data sharing with third parties</li>
+      </ul>
+
+      <h3>Permissions</h3>
+      <p>MrHydeBlog requests minimal permissions to function:</p>
+      <ul>
+        <li>Files access (for reading and writing Jekyll posts)</li>
+        <li>iCloud access (for syncing with GitHub)</li>
+      </ul>
+
+      <h3>Contact</h3>
+      <p>For privacy inquiries, contact: <a href="mailto:privacy@thelaboratory.cc">privacy@thelaboratory.cc</a></p>
+    </div>
+  </section>
+
+  <footer>
+    <div class="footer-content">
+      <a href="https://thelaboratory.cc" class="footer-link">Back to The Laboratory</a>
+      <a href="https://github.com/stirlo/mrhyde.thelaboratory.cc" class="footer-link">GitHub</a>
+    </div>
+  </footer>
+</div>
+
+<style>
+  .app-page {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 2rem 1rem;
+  }
+
+  .hero {
+    text-align: center;
+    padding: 4rem 2rem;
+    background: var(--card-background);
+    border-radius: var(--border-radius);
+    margin-bottom: 3rem;
+    box-shadow: var(--box-shadow);
+  }
+
+  .app-hero-icon {
+    width: 120px;
+    height: 120px;
+    border-radius: 24px;
+    margin: 0 auto 1.5rem;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  }
+
+  .hero-content h1 {
+    font-size: 2.5rem;
+    margin: 0 0 0.5rem 0;
+    color: var(--primary-color);
+  }
+
+  .app-description {
+    font-size: 1.25rem;
+    opacity: 0.9;
+    max-width: 600px;
+    margin: 0 auto;
+  }
+
+  .section-title {
+    font-size: 1.75rem;
+    margin: 2rem 0 1rem 0;
+    padding-bottom: 0.5rem;
+    border-bottom: 2px solid var(--primary-color);
+  }
+
+  .feature-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 2rem;
+    margin: 2rem 0;
+  }
+
+  .feature-card {
+    background: var(--card-background);
+    padding: 2rem;
+    border-radius: var(--border-radius);
+    box-shadow: var(--box-shadow);
+  }
+
+  .feature-icon {
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+  }
+
+  .privacy {
+    background: var(--card-background);
+    padding: 3rem;
+    border-radius: var(--border-radius);
+    margin: 2rem 0;
+    box-shadow: var(--box-shadow);
+  }
+
+  .privacy-content h3 {
+    color: var(--primary-color);
+    margin: 1.5rem 0 0.5rem 0;
+  }
+
+  .privacy-content ul {
+    line-height: 1.8;
+  }
+
+  footer {
+    text-align: center;
+    padding: 3rem 0;
+    margin-top: 3rem;
+    border-top: 1px solid var(--highlight-color);
+  }
+
+  .footer-link {
+    color: var(--primary-color);
+    text-decoration: none;
+    margin: 0 1rem;
+  }
+
+  @media (max-width: 768px) {
+    .feature-grid {
+      grid-template-columns: 1fr;
+    }
+
+    .hero {
+      padding: 3rem 1rem;
+    }
+  }
+</style>

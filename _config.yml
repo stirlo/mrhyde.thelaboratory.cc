@@ -1,0 +1,41 @@
+# Site Settings
+title: "MrHydeBlog"
+description: >-
+  Streamline Jekyll setup and blog editing on iOS.
+  Create new Jekyll sites from templates, edit posts, and sync with GitHub.
+baseurl: ""
+url: "https://mrhyde.thelaboratory.cc"
+timezone: UTC
+
+# Theme
+theme: minima
+
+# Build settings
+markdown: kramdown
+highlighter: rouge
+permalink: /:year/:month/:day/:title/
+
+# Performance optimizations
+future: false
+incremental: true
+
+# Plugins
+plugins:
+  - jekyll-feed
+  - jekyll-sitemap
+  - jekyll-seo-tag
+
+# SEO and Social
+author: "TFP Laboratory"
+github_username: stirlo
+
+# Exclude files
+exclude:
+  - README.md
+  - LICENSE
+  - .gitignore
+  - Gemfile
+  - Gemfile.lock
+  - node_modules
+  - vendor
+  - "*.zip"
