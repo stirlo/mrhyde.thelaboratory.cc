@@ -1,0 +1,9 @@
+_site
+.sass-cache
+.jekyll-cache
+.jekyll-metadata
+*.sublime-project
+.vscode
+.idea
+.DS_Store
+Gemfile.lock
